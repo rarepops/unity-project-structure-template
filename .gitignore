@@ -11,6 +11,8 @@
 *.pdb.meta
 *.apk
 *.unitypackage
+# Unity3D Generated File On Crash Reports #
+sysinfo.txt
  
 # ===================================== #
 # Visual Studio / MonoDevelop generated #
@@ -28,6 +30,7 @@ ExportedObj/
 *.svd
 *.pdb
 *.pidb
+*.opendb
  
 # ============ #
 # OS generated #
