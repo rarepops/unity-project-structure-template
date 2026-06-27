@@ -47,6 +47,6 @@ Unity project, or initialise a new project from this repo. Delete each
 
 Copyright © 2018–2026 Rares-Sebastian Popa.
 
-Licensed under the [PolyForm Strict License 1.0.0](LICENSE.md) — you may read and
-run the software for noncommercial purposes, but may not distribute it or
-distribute modified versions. See [LICENSE.md](LICENSE.md) for the full terms.
+Licensed under the [MIT License](LICENSE.md) — free to use, copy, modify, and
+distribute (including in your own projects), with attribution. See
+[LICENSE.md](LICENSE.md) for the full terms.
